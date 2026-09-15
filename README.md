@@ -5,7 +5,7 @@ I’m a 5th-year student at the University of Waikato, New Zealand, with a focus
 
 I previously completed a BSc (Major in Computer Science, Minor in Data Analytics) and a BSc (Hons) in Computer Science, and I’m now complementing this technical background with social science study to better understand complex issues using systems thinking and mixed-methods research.
 
-I’m particularly interested in applying these skills across the public sector, consulting, and think tanks; my policy interests include tech and AI, innovation and infrastructure, democracy, and workplace reform.
+I’m particularly interested in applying these skills across the public sector, consulting, and think tanks; my policy interests include tech and AI, democracy and institutions, workplace reform, and innovation and infrastructure.
 
 Outside university, I write a Substack on policy, culture, and society, go on day walks and overnight hikes, and serve in leadership roles with WPSSA, SPPANZ, and the Singularity AI Club.
 
