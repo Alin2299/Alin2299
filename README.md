@@ -1,11 +1,11 @@
 # Hi there, my name is Andrew Lin 👋
 
 ## About Me
-I'm an incoming Master of Philosophy, Politics and Economics student at Victoria University of Wellington. I'm drawn to politics and policy, history, economics, and how institutions and big ideas shape everyday life, from how we vote to how we work.
+I’m an incoming Master of Philosophy, Politics and Economics student at Victoria University of Wellington. I’m drawn to politics and policy, history, economics, and how institutions and big ideas shape life, from how we vote, to how we work, and what we value and think.
 
-I've taken a non-linear path, from a BSc and BSc (Hons) in Computer Science to a Diploma in Social Sciences at the University of Waikato. I bring data, argument, and systems thinking to these questions, and I'm interested in applying them across the public sector, consulting, and think tanks.
+I’ve taken a non-linear path, from a BSc and BSc (Hons) in Computer Science to a Diploma in Social Sciences at the University of Waikato. I bring data, argument, and systems thinking to these questions, and I’m interested in applying them across the public sector, consulting, and think tanks.
 
-My interests include tech and AI, democracy and institutions, workplace reform, international relations, and innovation and infrastructure. Outside university, I write a Substack on policy, culture, and society, go on day walks and overnight hikes, and have served as Treasurer of SPPANZ and Secretary of the Singularity AI Club.
+My interests include tech and AI, democracy and institutions, workplace reform, international relations, and innovation and infrastructure. Outside university, I write a Substack on policy, culture, and society, go on day walks and overnight hikes, and have held leadership roles, including Treasurer of SPPANZ.
 
 ## 🥇 Qualifications
 - Master of Philosophy, Politics and Economics, Victoria University of Wellington (starting 2027)
